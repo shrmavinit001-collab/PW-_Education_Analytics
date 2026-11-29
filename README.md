@@ -41,7 +41,7 @@ This project demonstrates how data analytics and visualization can help transfor
 The dashboard brings student enrollment, revenue, and placement analysis together in one place, making business performance easier to understand and evaluate.
 
 📸 Dashboard Preview 📸
-<img width="729" height="407" alt="image" src="https://github.com/user-attachments/assets/d9575d9d-272d-4fd8-b411-efa7ffb25092" />
+<img width="729" height="412" alt="image" src="https://github.com/user-attachments/assets/57be5434-e12e-4a83-9114-8d9518806245" />
 
 
 
